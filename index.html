@@ -14,14 +14,6 @@
   h1 { margin-top: 16px; font-size: 26px; letter-spacing: -.02em; }
   .ad, .ust p, h2 { font-family: Consolas, ui-monospace, Menlo, monospace; font-size: 12px; color: #9a9a9a; }
   .bio { margin-top: 12px; color: #d0d0d0; }
-  [hidden] { display: none !important; }
-  form { max-width: 260px; margin: auto; text-align: center; }
-  label { display: block; margin-bottom: 14px; color: #d0d0d0; }
-  input, button { width: 100%; min-height: 48px; border-radius: 10px; font: inherit; text-align: center; }
-  input { border: 1px solid #444; background: #141414; color: #f2f2f2; font-size: 20px; letter-spacing: .3em; }
-  button { margin-top: 10px; border: 0; background: #f2f2f2; color: #0a0a0a; font-weight: 600; cursor: pointer; }
-  input:focus-visible, button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
-  form p { min-height: 24px; margin-top: 12px; color: #ff9a9a; }
   h2 { display: flex; justify-content: space-between; padding-bottom: 10px; border-bottom: 1px solid #222; font-weight: 400; letter-spacing: .12em; }
   ul { list-style: none; padding: 0; margin-top: 14px; display: grid; gap: 12px; }
   li { position: relative; border: 1px solid #222; border-radius: 18px; padding: 14px; transition: border-color .2s; }
@@ -42,13 +34,6 @@
     <p class="ad">@ahmetfatihilhan</p>
     <p class="bio">Her biri bir duygu, hepsi kod.</p>
   </header>
-  <form id="kilit">
-    <label for="sifre">İpucu: Doğum Yılı</label>
-    <input id="sifre" inputmode="numeric" maxlength="4" autocomplete="off" required>
-    <button>Aç</button>
-    <p id="hata" role="alert"></p>
-  </form>
-  <section id="liste" hidden>
   <h2><span>KODLAR</span><span>13</span></h2>
   <ul>
     <li>
@@ -104,18 +89,6 @@
       <a href="affeder.html" aria-label="Beni affeder misin?, canlı izle"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg>Canlı izle</a>
     </li>
   </ul>
-  </section>
 </main>
-<script>
-  // shortcut: şifre kaynakta okunur, gerçek gizlilik gerekirse içeriği şifrele
-  const $ = id => document.getElementById(id);
-  const ac = () => { $('kilit').hidden = true; $('liste').hidden = false; };
-  if (sessionStorage.acik) ac();
-  $('kilit').onsubmit = e => {
-    e.preventDefault();
-    if ($('sifre').value.trim() === '2004') { sessionStorage.acik = 1; ac(); }
-    else { $('hata').textContent = 'Olmadı, bir daha dene.'; $('sifre').select(); }
-  };
-</script>
 </body>
 </html>
