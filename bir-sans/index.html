@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>bir şans</title>
+<meta name="claude:search" content="Interactive winter night in real-time WebGL: dark, and light. A single ice crystal floats in the black; a touch turns it into snowfall. One small light flies through it with a wake of glowing flakes, and the snow itself gathers into a white fir tree. The light spirals up, melts it green and leaves hundreds of gold lights behind. Roses open, gifts drop, the smallest gift opens and its light draws a glass speech bubble and writes a small yes or no question in a romantic italic. Yes lets a year of nights pass: coffee, a mountain, two champagne glasses, two cameras among falling leaves, a fountain of gold snow with a few pieces of popcorn in slow motion, and a bouquet of red roses that comes to rest in the gift while two lights climb the tree and become one star. No lets the letters fall like snow and rewinds everything. The mouse or a finger is a warm light that wakes the flakes it passes. Cinematic, photographic, black and gold. An interactive film or digital card.">
+<meta property="og:title" content="bir şans">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://xn--brsanshakedyorumbence-kgdff.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#030408">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23030408'/%3E%3Cg stroke='%23dfe9ff' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M16 5v22M6.500 10.500l19 11M6.500 21.500l19-11'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage" class="tap">
+  <canvas id="gl"></canvas>
+  <div id="wait"></div>
+  <div id="ring"></div>
+  <p id="say">bir şans
+verelim mi
+bize</p>
+  <button id="yes" class="pill" type="button" disabled>evet</button>
+  <button id="no" class="pill" type="button" disabled>hayır</button>
+  <div id="ctrl">
+    <button id="mute" type="button" aria-label="sesi kapat" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z"/><path class="w" d="M15.5 9a4 4 0 0 1 0 6M18 6.500a7.500 7.500 0 0 1 0 11"/><path class="x" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
+    <button id="replay" type="button" aria-label="başa sar"><svg viewBox="0 0 24 24"><path d="M11.500 6.500L5 12l6.500 5.500zM19 6.500L12.500 12l6.500 5.500z"/></svg></button>
+  </div>
+  <div id="live" aria-live="polite"></div>
+</div>
+<script src="js/shaders.js"></script>
+<script src="js/baked.js"></script>
+<script src="js/build.js"></script>
+<script src="js/things.js"></script>
+<script src="js/type.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
